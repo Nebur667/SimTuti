@@ -6,7 +6,14 @@ Het project is geïnspireerd door het waterstaatkundige erfgoed en Stoomgemaal D
 
 ## Spelen en ontwikkelen
 
-De huidige uitgangsversie is **v054** (4 december 2026).
+De huidige uitgangsversie is **v055** (4 december 2026).
+
+### Wijzigingen v055
+
+- Mariakapel Bergharen: houten omheining rondom de kapel met toegang.
+- Batenburg: volledige slotgracht, oevers en ophaalbrug gereserveerd; strengere grondvlakcontrole voor alle gebouwen.
+- Maas en Waal: meer zichtbare golfjes in de bestaande stroomrichting.
+- Rendering: gecachte kapelafbeelding, gebundelde golfanimatie, lagere resolutie voor de effectenlaag op hoge-DPI-schermen en geen actieve golfanimatie in verborgen tabbladen.
 
 - [index.html](index.html): de huidige browsergame.
 - [AGENTS.md](AGENTS.md): permanente ontwikkelrichtlijnen voor Codex en andere bijdragers.
